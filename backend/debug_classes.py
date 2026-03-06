@@ -1,0 +1,3 @@
+from app.model.model import DR_CLASSES, DR_SEVERITY_COLORS
+print('DR_CLASSES:', DR_CLASSES)
+print('DR_SEVERITY_COLORS:', DR_SEVERITY_COLORS)
